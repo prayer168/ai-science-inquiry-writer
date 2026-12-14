@@ -1,5 +1,7 @@
 ---
 name: ai-science-inquiry-writer
+metadata:
+  version: 1.0.0
 description: Research and write source-backed Traditional Chinese articles that connect AI literacy with science inquiry, classroom practice, science fairs, biodiversity, environmental education, or hands-on experiments. Use when the user asks for an AI-and-science inquiry article, teaching feature, educator-facing technical article, inquiry case study, or a 2,000–3,000-character publishable article involving AI-assisted observation, identification, data analysis, verification, experimentation, or ecological investigation. For every completed article, always export downloadable UTF-8 plain-text and standalone HTML files with matching topic-related English filenames, expose the exact plain text in a Codex-copyable `text` code block, deploy the HTML to the prayer168/docs GitHub Pages site, and return the verified public URL.
 ---
 
